@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NagrikSetu citizen services transparency prototype">
+  <title>NagrikSetu | Public services, clearly tracked</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="brand-mark"><i class="bi bi-signpost-2-fill"></i></span><span>Nagrik<span>Setu</span></span></div>
+    <div class="profile-mini"><div class="avatar">AM</div><div><strong>Ananya Mehta</strong><small>Citizen account</small></div><i class="bi bi-chevron-down"></i></div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <p class="nav-label">Workspace</p>
+      <button class="nav-item active" data-view="overview"><i class="bi bi-grid-1x2-fill"></i>Overview</button>
+      <button class="nav-item" data-view="services"><i class="bi bi-search"></i>Find a service</button>
+      <button class="nav-item" data-view="applications"><i class="bi bi-folder2-open"></i>My applications <b>3</b></button>
+      <button class="nav-item" data-view="notifications"><i class="bi bi-bell"></i>Notifications <b class="alert-count">2</b></button>
+      <p class="nav-label">Account</p>
+      <button class="nav-item" data-view="grievance"><i class="bi bi-chat-square-text"></i>Grievance</button>
+      <button class="nav-item" data-view="profile"><i class="bi bi-person"></i>Profile & security</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="support-card"><i class="bi bi-headset"></i><strong>Need help?</strong><span>Talk to our service guide</span><button>Start a chat <i class="bi bi-arrow-up-right"></i></button></div><small class="prototype-note"><i class="bi bi-shield-check"></i> College prototype · Not an official government portal</small></div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open menu"><i class="bi bi-list"></i></button><div class="breadcrumb"><span>Citizen workspace</span><i class="bi bi-chevron-right"></i><strong id="pageCrumb">Overview</strong></div><div class="top-actions"><button class="icon-button" data-view="notifications" aria-label="Notifications"><i class="bi bi-bell"></i><em></em></button><div class="top-avatar">AM</div></div></header>
+    <div id="appView"></div>
+  </main>
+  <div class="toast" id="toast"><i class="bi bi-check-circle-fill"></i><span>Application saved</span></div>
+  <script src="app.js"></script>
+</body>
+</html>
